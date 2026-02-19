@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>applicationform</title>
+</head>
+<body>
+    <main>
+        <section>
+        <button type="button"><a href="JobDetail.html">Back</a></button>
+    </section>
+        <fieldset>
+        <legend>Application Form</legend>
+        <form action="Response.html" method="get" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="fullname">Fullname:</label>
+            <input type="text" name="fullname" id="fullname"> <br> <br>
+            <label for="Email">Email</label>
+            <input type="email" name="Email" id="Email"> <br> <br>
+            <label for="Phonenumber">Phonenumber</label>
+            <input type="tel" name="Phonenumber" id="Phonenumber"> <br> <br>
+            <label for="Portfoliolink">Portfolio Link</label>
+            <input type="url" name="Portfoliolink" id="Portfoliolink"> <br> <br>
+            <label for="Currentcity">Currentcity</label>
+            <input type="text" name="Currentcity" id="Currentcity">
+            <label for="relocation">Are you able to Relocate?</label>
+            <input type="radio" name="relocation" id="relocation" value="yes">
+            <label for="relocation">yes</label>
+            <input type="radio" name="relocation" id="relocation" value="no">
+            <label for="relocation">no</label>
+        </fieldset>
+        <fieldset>
+            <legend>Job & Availability Details</legend>
+            <label for="roles">select role:</label>
+            <datalist id="roles" list="roles">
+                <option value="frontend developer"></option>
+                <option value="backend developer"></option>
+            </datalist>
+            <label for="yoe">Years of Experience</label>
+            <input type="number" name="yoe" id="yoe" min="0" max="5">
+            <label for="startdate">startdate:</label>
+            <input type="date" name="startdate" id="startdate"><br> <br>
+            <label for="employmentpreference">Employment Preference</label>
+            <input type="radio" name="employmentpreference" id="employmentpreference" value="internship">
+            <label for="employmentpreference">internship</label> <br> <br>
+            <input type="radio" name="employmentpreference" id="employmentpreference" value="fulltime">
+            <label for="fulltime">fulltime</label><br> <br>
+            <input type="radio" name="employmentpreference" id="employmentpreference" value="contract">
+            <label for="employmentpreference">Contract</label>   
+        </fieldset>
+        <fieldset>
+            <legend>Documents uploads</legend>
+            <label for="resume">Resume uplaod</label>
+            <input type="file" name="resume" id="resume"  accept=".pdf"><br> <br>
+            <label for="cv">Cover letter</label>
+            <input type="file" name="cv" id="cv" accept=".pdf,.docs"><br> <br>
+            <label for="Portfolio">Portfolio file:</label>
+            <input type="file" name="Portfolio" id="Portfolio"> <br> <br>
+            <input type="checkbox" name="true" id="true" required>
+            <label for="checkbox">Agree <small>terms&conditions</small></label>
+        </fieldset>
+        <fieldset>
+            <legend>Skills & fit</legend>
+            <label for="summary">write your skills and experience:</label>
+            <textarea name="summary" id="summary" rows="5" cols="5"></textarea>
+            <label for="rating">Rate yourself on mentioned Skills:</label>
+            <input type="range" name="rating" id="rating" min="1" max="5"> <br> <br>
+            <label for="skills">known Technologies:</label>
+            <input list="skills" name="skills" id="skills">
+            <datalist id="skills">
+                <option value="html"></option>
+                <option value="css"></option>
+                <option value="js"></option>
+            </datalist>
+            <label for="Availability">Availability for an interview:</label>
+            <input type="week" name="Availability" id="Availability">
+        </fieldset>
+        <button type="submit">Submit</button>
+        </form>
+    </fieldset>
+    
+    </main>
+    <footer>
+        <p>contact us : test@gsstech.in</p>
+    </footer>
+</body>
+</html>

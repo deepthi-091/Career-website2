@@ -1,0 +1,46 @@
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: black;
+    z-index: 100;    
+}
+header h1{
+    text-align: center;
+}
+header nav {
+    display: flex;
+    background-color: black;
+    justify-content: stretch;
+    gap: 10px;    
+}
+header a{
+    text-decoration: none;
+    color: white;
+}
+header nav a:hover{
+    color: green;
+}
+main{
+    margin-top: 100px;
+    padding: 20px;
+}
+
+footer{
+    position: fixed;
+    bottom:0;
+    left: 0;
+    width: 100%;
+    background-color: gray;
+    color: white;
+    text-align: center; 
+}
+
+
